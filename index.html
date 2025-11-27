@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuromarketing Insights - Unlock Consumer Behavior</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background-color: #F8F9FA; color: #333; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h1, h2, h3 { color: #007BFF; margin-bottom: 20px; }
+        a { color: #007BFF; text-decoration: none; }
+        button { background-color: #007BFF; color: white; border: none; padding: 12px 24px; cursor: pointer; border-radius: 5px; font-size: 16px; transition: background-color 0.3s; }
+        button:hover { background-color: #0056b3; }
+
+        /* Header and Navigation */
+        header { background-color: white; padding: 15px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav .logo { font-weight: bold; font-size: 24px; }
+        nav ul { list-style: none; display: flex; margin: 0; padding: 0; }
+        nav li { margin: 0 15px; }
+        nav a { font-weight: 500; padding: 10px; transition: color 0.3s; }
+        nav a:hover { color: #0056b3; text-decoration: underline; }
+
+        /* Main Content */
+        main { margin-top: 100px; min-height: 80vh; }
+        .page { display: none; opacity: 0; transition: opacity 0.5s ease; }
+        .page.active { display: block; opacity: 1; }
+
+        /* Hero Sections */
+        .hero { background-size: cover; background-position: center; height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; position: relative; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,123,255,0.5); }
+        .hero-content { position: relative; z-index: 1; max-width: 600px; }
+
+        /* Sections */
+        .section { padding: 50px 0; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .testimonial-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; margin: 20px 0; }
+        .testimonial-card img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; }
+        .slider { position: relative; overflow: hidden; max-width: 800px; margin: 0 auto; }
+        .slides { display: flex; transition: transform 0.5s ease; }
+        .slide { min-width: 100%; }
+        .slider-controls { text-align: center; margin-top: 20px; }
+        .dot { display: inline-block; width: 12px; height: 12px; background: #ccc; border-radius: 50%; margin: 0 5px; cursor: pointer; transition: background 0.3s; }
+        .dot.active { background: #007BFF; }
+
+        /* Contact Form */
+        form { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        input, textarea, select { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; }
+        textarea { height: 120px; resize: vertical; }
+
+        /* Footer */
+        footer { background-color: #007BFF; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) { 
+            .grid { grid-template-columns: 1fr; } 
+            nav ul { flex-direction: column; align-items: center; } 
+            nav li { margin: 10px 0; }
+            .hero { height: 300px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Neuromarketing Insights</div>
+            <ul>
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                <li><a href="#" onclick="showPage('testimonials')">Testimonials</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop&crop=center');">
+                <div class="hero-content">
+                    <h1>Unlock the Science of Consumer Behavior with Neuromarketing</h1>
+                    <p>Harness neuroscience to drive smarter digital marketing decisions.</p>
+                    <button onclick="showPage('about')">Start Learning Today</button>
+                </div>
+            </section>
+            <section class="section">
+                <div class="grid">
+                    <div>
+                        <h2>Why Neuromarketing Matters</h2>
+                        <p>Neuromarketing reveals subconscious triggers that influence buying decisions, helping businesses create more effective campaigns and boost engagement.</p>
+                        <ul>
+                            <li>Enhance user experience with data-driven insights</li>
+                            <li>Achieve higher conversion rates through emotional connections</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Neuromarketing concept illustration" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+            </section>
+            <section class="section">
+                <h2>Success Stories</h2>
+                <div class="testimonial-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Client testimonial avatar" style="border-radius:50%;">
+                    <p>"Neuromarketing strategies increased our click-through rates by 35%!"</p>
+                    <cite>- Marketing Director, TechCorp</cite>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Us Page -->
+        <div id="about" class="page">
+            <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&h=400&fit=crop&crop=center');">
+                <div class="hero-content">
+                    <h1>Our Mission in Neuromarketing</h1>
+                    <p>Empowering businesses with neuroscience-backed marketing solutions.</p>
+                </div>
+            </section>
+            <section class="section">
+                <div class="grid">
+                    <div>
+                        <h2>About Neuromarketing Insights</h2>
+                        <p>We specialize in applying neuroscience to digital marketing, focusing on values like innovation, ethics, and measurable results. Our expertise includes eye-tracking studies and behavioral analysis to optimize campaigns.</p>
+                        <p>Our mission: To bridge the gap between brain science and business success.</p>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop" alt="Professional workspace with team" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+                <button onclick="showPage('contact')">Learn More About Our Services</button>
+            </section>
+        </div>
+
+        <!-- Testimonials Page -->
+        <div id="testimonials" class="page">
+            <section class="section">
+                <h1>Testimonials: Growth Through Neuromarketing</h1>
+                <div class="slider">
+                    <div class="slides">
+                        <div class="slide testimonial-card">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=150&h=150&fit=crop" alt="Bright flower symbolizing growth" style="border-radius:50%;">
+                            <p>"Our sales blossomed after implementing neuromarketing tactics—ROI up 50%!"</p>
+                            <cite>- CEO, BloomTech</cite>
+                        </div>
+                        <div class="slide testimonial-card">
+                            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=150&h=150&fit=crop" alt="Vibrant flower representing success" style="border-radius:50%;">
+                            <p>"Neuromarketing helped us connect emotionally with customers, leading to lasting loyalty."</p>
+                            <cite>- Brand Manager, InnovateCo</cite>
+                        </div>
+                        <div class="slide testimonial-card">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=150&h=150&fit=crop" alt="Colorful flower for positive outcomes" style="border-radius:50%;">
+                            <p>"From insight to action—neuromarketing transformed our digital strategy."</p>
+                            <cite>- Marketing Lead, FutureBiz</cite>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Us Page -->
+        <div id="contact" class="page">
+            <section class="section">
+                <h1>Get in Touch</h1>
+                <p>Ready to explore neuromarketing for your business? Contact us today.</p>
+                <div class="grid">
+                    <div>
+                        <h3>Contact Information</h3>
+                        <p><strong>Phone:</strong> +1 (555) 123-4567 | +44 20 7946 0958</p>
+                        <p><strong>Email:</strong> info@neuromarketinginsights.com</p>
+                        <p><strong>Address:</strong> 123 Marketing Lane, Digital City, USA</p>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1486312338219-ce68e2c6f44d?w=600&h=400&fit=crop" alt="Clean, modern workspace" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone Number">
+                    <select required>
+                        <option value="">Select Inquiry Type</option>
+                        <option value="consultation">Consultation</option>
+                        <option value="partnership">Partnership</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Neuromarketing Insights. All rights reserved. | <a href="#" style="color:white;">Privacy Policy</a></p>
+    </footer>
+
+    <script>
+        // Seamless Page Navigation
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            // Show the selected page
+            document.getElementById(pageId).classList.add('active');
+            // Smooth scroll to top for better UX
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Testimonials Slider Functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function goToSlide(index) {
+            currentSlide = index;
+            document.querySelector('.slides').style.transform = `translateX(-${index * 100}%)`;
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[index].classList.add('active');
+        }
+
+        // Auto-advance slider every 5 seconds
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            goToSlide(currentSlide);
+        }, 5000);
+
+        // Contact Form Submission (Demo Alert - Integrate with backend for real use)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon. (This is a demo; in a live site, this would send data to a server.)');
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>
